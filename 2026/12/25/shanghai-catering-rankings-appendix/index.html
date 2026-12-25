@@ -1,0 +1,1784 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta name="keywords" content="上海餐饮数据榜单与字段口径附录：28个品类、17个区标签全表与二次清洗建议, 上海餐饮,数据分析,可视化,消费观察,黄籽皓">
+    <meta name="description" content="这篇文章是主分析文《6.4万条餐饮数据里的上海食光》的数据附录，把完整的品类表、行政区表、高热度与高评分记录表一次性列全，方便查证和二次分析。
+下载原始 Excel 数据表（上海餐饮_清洗后 字节副本）
+
+为什么不能直接发布“门店 Top ">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="renderer" content="webkit|ie-stand|ie-comp">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+    <title>上海餐饮数据榜单与字段口径附录：28个品类、17个区标签全表与二次清洗建议 | 上海餐饮数据观察</title>
+    <link rel="icon" type="image/png" href="/shanghai-catering-blog/favicon.png">
+    
+
+
+    <!-- bg-cover style     -->
+
+
+
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/awesome/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/materialize/materialize.min.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/aos/aos.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/animate/animate.min.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/lightGallery/css/lightgallery.min.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/css/matery.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/css/my.css">
+<link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/css/dark.css" media="none" onload="if(media!='all')media='all'">
+
+
+
+
+    <link rel="stylesheet" href="/shanghai-catering-blog/libs/tocbot/tocbot.css">
+    <link rel="stylesheet" href="/shanghai-catering-blog/css/post.css">
+
+
+
+
+    
+
+
+
+    <script src="/shanghai-catering-blog/libs/jquery/jquery-3.6.0.min.js"></script>
+
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<body>
+    <header class="navbar-fixed">
+    <nav id="headNav" class="bg-color nav-transparent">
+        <div id="navContainer" class="nav-wrapper container">
+            <div class="brand-logo">
+                <a href="/shanghai-catering-blog/" class="waves-effect waves-light">
+                    
+                    <img src="/shanghai-catering-blog/medias/logo.png" class="logo-img" alt="LOGO">
+                    
+                    <span class="logo-span">上海餐饮数据观察</span>
+                </a>
+            </div>
+            
+
+<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
+<ul class="right nav-menu">
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/shanghai-catering-blog/" class="waves-effect waves-light">
+      
+      <i class="fas fa-home" style="zoom: 0.6;"></i>
+      
+      <span>首页</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/shanghai-catering-blog/tags" class="waves-effect waves-light">
+      
+      <i class="fas fa-tags" style="zoom: 0.6;"></i>
+      
+      <span>标签</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/shanghai-catering-blog/categories" class="waves-effect waves-light">
+      
+      <i class="fas fa-bookmark" style="zoom: 0.6;"></i>
+      
+      <span>分类</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/shanghai-catering-blog/archives" class="waves-effect waves-light">
+      
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
+      
+      <span>归档</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/shanghai-catering-blog/about" class="waves-effect waves-light">
+      
+      <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
+      
+      <span>关于</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="https://95fzjgf4mh-byte.github.io/" class="waves-effect waves-light">
+      
+      <i class="fas fa-film" style="zoom: 0.6;"></i>
+      
+      <span>电影博客</span>
+    </a>
+    
+  </li>
+  
+  <li>
+    <a href="#searchModal" class="modal-trigger waves-effect waves-light">
+      <i id="searchIcon" class="fas fa-search" title="搜索" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+  <li>
+    <a href="javascript:;" class="waves-effect waves-light" onclick="switchNightMode()" title="深色/浅色模式" >
+      <i id="sum-moon-icon" class="fas fa-sun" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+</ul>
+
+
+<div id="mobile-nav" class="side-nav sidenav">
+
+    <div class="mobile-head bg-color">
+        
+        <img src="/shanghai-catering-blog/medias/logo.png" class="logo-img circle responsive-img">
+        
+        <div class="logo-name">上海餐饮数据观察</div>
+        <div class="logo-desc">
+            
+            基于 64,028 条上海餐饮清洗后样本的可视化数据分析、品类与区域榜单及原表下载。
+            
+        </div>
+    </div>
+
+    <ul class="menu-list mobile-menu-list">
+        
+        <li class="m-nav-item">
+	  
+		<a href="/shanghai-catering-blog/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-home"></i>
+			
+			首页
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/shanghai-catering-blog/tags" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-tags"></i>
+			
+			标签
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/shanghai-catering-blog/categories" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-bookmark"></i>
+			
+			分类
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/shanghai-catering-blog/archives" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-archive"></i>
+			
+			归档
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/shanghai-catering-blog/about" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-user-circle"></i>
+			
+			关于
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="https://95fzjgf4mh-byte.github.io/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-film"></i>
+			
+			电影博客
+		</a>
+          
+        </li>
+        
+        
+        <li><div class="divider"></div></li>
+        <li>
+            <a href="https://github.com/95fzjgf4mh-byte/shanghai-catering-blog" class="waves-effect waves-light" target="_blank">
+                <i class="fab fa-github-square fa-fw"></i>Fork Me
+            </a>
+        </li>
+        
+    </ul>
+</div>
+
+
+        </div>
+
+        
+            <style>
+    .nav-transparent .github-corner {
+        display: none !important;
+    }
+
+    .github-corner {
+        position: absolute;
+        z-index: 10;
+        top: 0;
+        right: 0;
+        border: 0;
+        transform: scale(1.1);
+    }
+
+    .github-corner svg {
+        color: #0f9d58;
+        fill: #fff;
+        height: 64px;
+        width: 64px;
+    }
+
+    .github-corner:hover .octo-arm {
+        animation: a 0.56s ease-in-out;
+    }
+
+    .github-corner .octo-arm {
+        animation: none;
+    }
+
+    @keyframes a {
+        0%,
+        to {
+            transform: rotate(0);
+        }
+        20%,
+        60% {
+            transform: rotate(-25deg);
+        }
+        40%,
+        80% {
+            transform: rotate(10deg);
+        }
+    }
+</style>
+
+<a href="https://github.com/95fzjgf4mh-byte/shanghai-catering-blog" class="github-corner tooltipped hide-on-med-and-down" target="_blank"
+   data-tooltip="Fork Me" data-position="left" data-delay="50">
+    <svg viewBox="0 0 250 250" aria-hidden="true">
+        <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
+        <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2"
+              fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path>
+        <path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z"
+              fill="currentColor" class="octo-body"></path>
+    </svg>
+</a>
+        
+    </nav>
+
+</header>
+
+    
+
+
+
+<div class="bg-cover pd-header post-cover" style="background-image: url('/shanghai-catering-blog/medias/featureimages/21.jpg')">
+    <div class="container" style="right: 0px;left: 0px;">
+        <div class="row">
+            <div class="col s12 m12 l12">
+                <div class="brand">
+                    <h1 class="description center-align post-title">上海餐饮数据榜单与字段口径附录：28个品类、17个区标签全表与二次清洗建议</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<main class="post-container content">
+
+    
+    <div class="row">
+    <div id="main-content" class="col s12 m12 l9">
+        <!-- 文章内容详情 -->
+<div id="artDetail">
+    <div class="card">
+        <div class="card-content article-info">
+            <div class="row tag-cate">
+                <div class="col s7">
+                    
+                    <div class="article-tag">
+                        
+                            <a href="/shanghai-catering-blog/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                                <span class="chip bg-color">上海餐饮</span>
+                            </a>
+                        
+                            <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E9%99%84%E5%BD%95/">
+                                <span class="chip bg-color">数据附录</span>
+                            </a>
+                        
+                            <a href="/shanghai-catering-blog/tags/%E6%8E%92%E8%A1%8C%E6%A6%9C/">
+                                <span class="chip bg-color">排行榜</span>
+                            </a>
+                        
+                            <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                                <span class="chip bg-color">数据清洗</span>
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+                <div class="col s5 right-align">
+                    
+                    <div class="post-cate">
+                        <i class="fas fa-bookmark fa-fw icon-category"></i>
+                        
+                            <a href="/shanghai-catering-blog/categories/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE%E6%95%B0%E6%8D%AE/" class="post-category">
+                                上海餐饮数据
+                            </a>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="post-info">
+                
+                <div class="post-date info-break-policy">
+                    <i class="far fa-calendar-minus fa-fw"></i>发布日期:&nbsp;&nbsp;
+                    2026-12-25
+                </div>
+                
+
+                
+
+                
+
+                
+
+                
+            </div>
+        </div>
+        <hr class="clearfix">
+
+        
+
+        
+
+        <div class="card-content article-card-content">
+            <div id="articleContent">
+                <p>这篇文章是主分析文<a href="/shanghai-catering-blog/2026/12/25/shanghai-catering-insights/">《6.4万条餐饮数据里的上海食光》</a>的数据附录，把完整的品类表、行政区表、高热度与高评分记录表一次性列全，方便查证和二次分析。</p>
+<p><a href="/shanghai-catering-blog/downloads/shanghai-catering-cleaned.xlsx" download><strong>下载原始 Excel 数据表（上海餐饮_清洗后 字节副本）</strong></a></p>
+
+<div class="note danger"><p><strong>为什么不能直接发布“门店 Top 10”？</strong></p>
+<p>源表只有 <code>类别、行政区、点评数、口味、环境、服务、人均消费、Lng、Lat</code> 九列，<strong>没有门店名称、门店 ID、详细地址或官方商圈字段</strong>。因此下文所有单条记录榜单均标注 <strong>Excel 行号 + 类别 + 行政区 + 经纬度</strong>（Excel 第 1 行为表头），绝不编造餐厅名字。同坐标也可能是商场&#x2F;楼宇多店共用定位，不能直接把同经纬度记录当重复数据删除（同坐标记录涉及 28,446 条，占 44.43%）。</p>
+</div>
+
+<h2 id="一、28-个品类原始标签完整统计表"><a href="#一、28-个品类原始标签完整统计表" class="headerlink" title="一、28 个品类原始标签完整统计表"></a>一、28 个品类原始标签完整统计表</h2><p>说明：<code>正人均均值</code> 与 <code>正人均中位数</code> 均剔除人均消费 &#x3D; 0 的记录；<code>三项均分</code> 为 <code>(口味+环境+服务)/3</code> 的组内均值（未加权）；标 <code>*</code> 的标签为疑似截断或过于笼统的原始词，保留原值不做擅自改写。</p>
+<table>
+<thead>
+<tr>
+<th>类别（原始标签）</th>
+<th align="right">记录数</th>
+<th align="right">记录占比%</th>
+<th align="right">总点评数</th>
+<th align="right">点评占比%</th>
+<th align="right">正人均均值(元)</th>
+<th align="right">正人均中位数(元)</th>
+<th align="right">三项均分</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>快餐</td>
+<td align="right">10,744</td>
+<td align="right">16.78</td>
+<td align="right">1,847,238</td>
+<td align="right">9.35</td>
+<td align="right">24.72</td>
+<td align="right">21</td>
+<td align="right">7.2283</td>
+</tr>
+<tr>
+<td>甜点</td>
+<td align="right">8,115</td>
+<td align="right">12.67</td>
+<td align="right">1,260,597</td>
+<td align="right">6.38</td>
+<td align="right">33.79</td>
+<td align="right">20</td>
+<td align="right">7.3706</td>
+</tr>
+<tr>
+<td>美食*</td>
+<td align="right">6,290</td>
+<td align="right">9.82</td>
+<td align="right">662,023</td>
+<td align="right">3.35</td>
+<td align="right">78.84</td>
+<td align="right">44</td>
+<td align="right">7.1865</td>
+</tr>
+<tr>
+<td>浙菜</td>
+<td align="right">5,615</td>
+<td align="right">8.77</td>
+<td align="right">2,128,271</td>
+<td align="right">10.77</td>
+<td align="right">98.96</td>
+<td align="right">77</td>
+<td align="right">7.2516</td>
+</tr>
+<tr>
+<td>啡厅*</td>
+<td align="right">3,900</td>
+<td align="right">6.09</td>
+<td align="right">589,076</td>
+<td align="right">2.98</td>
+<td align="right">45.34</td>
+<td align="right">39</td>
+<td align="right">7.4858</td>
+</tr>
+<tr>
+<td>川菜</td>
+<td align="right">3,868</td>
+<td align="right">6.04</td>
+<td align="right">1,254,158</td>
+<td align="right">6.35</td>
+<td align="right">61.59</td>
+<td align="right">58</td>
+<td align="right">7.2296</td>
+</tr>
+<tr>
+<td>西餐</td>
+<td align="right">3,762</td>
+<td align="right">5.88</td>
+<td align="right">1,552,841</td>
+<td align="right">7.86</td>
+<td align="right">113.13</td>
+<td align="right">71</td>
+<td align="right">7.6145</td>
+</tr>
+<tr>
+<td>火锅</td>
+<td align="right">3,505</td>
+<td align="right">5.47</td>
+<td align="right">2,631,706</td>
+<td align="right">13.31</td>
+<td align="right">103.51</td>
+<td align="right">94</td>
+<td align="right">7.5727</td>
+</tr>
+<tr>
+<td>烧烤</td>
+<td align="right">3,061</td>
+<td align="right">4.78</td>
+<td align="right">649,638</td>
+<td align="right">3.29</td>
+<td align="right">76.90</td>
+<td align="right">66</td>
+<td align="right">7.2728</td>
+</tr>
+<tr>
+<td>本菜*</td>
+<td align="right">2,241</td>
+<td align="right">3.50</td>
+<td align="right">1,539,068</td>
+<td align="right">7.79</td>
+<td align="right">165.26</td>
+<td align="right">112</td>
+<td align="right">7.7292</td>
+</tr>
+<tr>
+<td>粤菜</td>
+<td align="right">2,017</td>
+<td align="right">3.15</td>
+<td align="right">1,530,364</td>
+<td align="right">7.74</td>
+<td align="right">128.96</td>
+<td align="right">81</td>
+<td align="right">7.3949</td>
+</tr>
+<tr>
+<td>海鲜</td>
+<td align="right">1,859</td>
+<td align="right">2.90</td>
+<td align="right">395,486</td>
+<td align="right">2.00</td>
+<td align="right">123.64</td>
+<td align="right">107</td>
+<td align="right">7.3243</td>
+</tr>
+<tr>
+<td>湘菜</td>
+<td align="right">1,738</td>
+<td align="right">2.71</td>
+<td align="right">341,552</td>
+<td align="right">1.73</td>
+<td align="right">56.76</td>
+<td align="right">55.5</td>
+<td align="right">7.1632</td>
+</tr>
+<tr>
+<td>北菜*</td>
+<td align="right">1,372</td>
+<td align="right">2.14</td>
+<td align="right">389,474</td>
+<td align="right">1.97</td>
+<td align="right">49.09</td>
+<td align="right">47</td>
+<td align="right">7.1871</td>
+</tr>
+<tr>
+<td>龙虾</td>
+<td align="right">1,250</td>
+<td align="right">1.95</td>
+<td align="right">207,290</td>
+<td align="right">1.05</td>
+<td align="right">92.46</td>
+<td align="right">89</td>
+<td align="right">7.1832</td>
+</tr>
+<tr>
+<td>料理*</td>
+<td align="right">1,014</td>
+<td align="right">1.58</td>
+<td align="right">671,758</td>
+<td align="right">3.40</td>
+<td align="right">72.76</td>
+<td align="right">67</td>
+<td align="right">7.4587</td>
+</tr>
+<tr>
+<td>常菜*</td>
+<td align="right">802</td>
+<td align="right">1.25</td>
+<td align="right">11,936</td>
+<td align="right">0.06</td>
+<td align="right">45.28</td>
+<td align="right">42</td>
+<td align="right">7.1071</td>
+</tr>
+<tr>
+<td>蟹宴</td>
+<td align="right">577</td>
+<td align="right">0.90</td>
+<td align="right">42,794</td>
+<td align="right">0.22</td>
+<td align="right">241.32</td>
+<td align="right">180</td>
+<td align="right">7.1813</td>
+</tr>
+<tr>
+<td>助餐*</td>
+<td align="right">517</td>
+<td align="right">0.81</td>
+<td align="right">426,869</td>
+<td align="right">2.16</td>
+<td align="right">135.32</td>
+<td align="right">114</td>
+<td align="right">7.4025</td>
+</tr>
+<tr>
+<td>亚菜*</td>
+<td align="right">476</td>
+<td align="right">0.74</td>
+<td align="right">645,370</td>
+<td align="right">3.27</td>
+<td align="right">102.32</td>
+<td align="right">98</td>
+<td align="right">7.7562</td>
+</tr>
+<tr>
+<td>疆菜*</td>
+<td align="right">395</td>
+<td align="right">0.62</td>
+<td align="right">314,278</td>
+<td align="right">1.59</td>
+<td align="right">56.88</td>
+<td align="right">63</td>
+<td align="right">7.4408</td>
+</tr>
+<tr>
+<td>湾菜*</td>
+<td align="right">395</td>
+<td align="right">0.62</td>
+<td align="right">263,581</td>
+<td align="right">1.33</td>
+<td align="right">89.72</td>
+<td align="right">57</td>
+<td align="right">7.4194</td>
+</tr>
+<tr>
+<td>素菜</td>
+<td align="right">159</td>
+<td align="right">0.25</td>
+<td align="right">100,847</td>
+<td align="right">0.51</td>
+<td align="right">75.81</td>
+<td align="right">63.5</td>
+<td align="right">7.7300</td>
+</tr>
+<tr>
+<td>西菜*</td>
+<td align="right">146</td>
+<td align="right">0.23</td>
+<td align="right">43,814</td>
+<td align="right">0.22</td>
+<td align="right">64.23</td>
+<td align="right">63.5</td>
+<td align="right">7.2053</td>
+</tr>
+<tr>
+<td>南菜*</td>
+<td align="right">135</td>
+<td align="right">0.21</td>
+<td align="right">220,247</td>
+<td align="right">1.11</td>
+<td align="right">90.13</td>
+<td align="right">94.5</td>
+<td align="right">7.8899</td>
+</tr>
+<tr>
+<td>州菜*</td>
+<td align="right">53</td>
+<td align="right">0.08</td>
+<td align="right">26,965</td>
+<td align="right">0.14</td>
+<td align="right">72.54</td>
+<td align="right">68</td>
+<td align="right">7.6465</td>
+</tr>
+<tr>
+<td>面馆</td>
+<td align="right">21</td>
+<td align="right">0.03</td>
+<td align="right">15,550</td>
+<td align="right">0.08</td>
+<td align="right">26.72</td>
+<td align="right">27</td>
+<td align="right">7.2476</td>
+</tr>
+<tr>
+<td>午茶*</td>
+<td align="right">1</td>
+<td align="right">&lt;0.01</td>
+<td align="right">2,569</td>
+<td align="right">0.01</td>
+<td align="right">150.00</td>
+<td align="right">150</td>
+<td align="right">7.9333</td>
+</tr>
+</tbody></table>
+<p>疑似截断标签合计 10,432 条（占 <strong>16.29%</strong>），例如“啡厅”3,900 条、“本菜”2,241 条、“北菜”1,372 条、“常菜”802 条、“助餐”517 条等。它们<strong>很可能是</strong>咖啡厅、本帮菜、东北菜&#x2F;北方菜、家常菜、自助餐等词在采集或清洗截断时丢了首字，但这只是推测，正式分析前最好回源核验，而不是直接改标签。</p>
+<h2 id="二、17-个行政区原始标签完整统计表"><a href="#二、17-个行政区原始标签完整统计表" class="headerlink" title="二、17 个行政区原始标签完整统计表"></a>二、17 个行政区原始标签完整统计表</h2><p><code>*</code> 为历史行政区划标签（卢湾区 2011 年并入黄浦区，闸北区 2015 年并入静安区），源表共 5,243 条历史标签记录（占 8.19%），本文保留原标签未合并。奉贤 11 条、金山 10 条的均值代表性极弱（金山的正人均均值 102.5 元仅来自 2 条正人均记录；奉贤正人均样本为 0）。</p>
+<table>
+<thead>
+<tr>
+<th>行政区（原始标签）</th>
+<th align="right">记录数</th>
+<th align="right">记录占比%</th>
+<th align="right">总点评数</th>
+<th align="right">平均点评数</th>
+<th align="right">点评中位数</th>
+<th align="right">人均0占比%</th>
+<th align="right">正人均均值(元)</th>
+<th align="right">正人均中位数(元)</th>
+<th align="right">三项均分</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>浦东新区</td>
+<td align="right">9,244</td>
+<td align="right">14.44</td>
+<td align="right">3,374,404</td>
+<td align="right">365.04</td>
+<td align="right">28</td>
+<td align="right">36.34</td>
+<td align="right">76.58</td>
+<td align="right">56</td>
+<td align="right">7.4162</td>
+</tr>
+<tr>
+<td>闵行区</td>
+<td align="right">6,792</td>
+<td align="right">10.61</td>
+<td align="right">1,498,091</td>
+<td align="right">220.57</td>
+<td align="right">12</td>
+<td align="right">47.01</td>
+<td align="right">70.48</td>
+<td align="right">53</td>
+<td align="right">7.3509</td>
+</tr>
+<tr>
+<td>松江区</td>
+<td align="right">5,250</td>
+<td align="right">8.20</td>
+<td align="right">360,111</td>
+<td align="right">68.59</td>
+<td align="right">3</td>
+<td align="right">58.11</td>
+<td align="right">51.38</td>
+<td align="right">39</td>
+<td align="right">7.2364</td>
+</tr>
+<tr>
+<td>宝山区</td>
+<td align="right">5,061</td>
+<td align="right">7.90</td>
+<td align="right">797,523</td>
+<td align="right">157.58</td>
+<td align="right">8</td>
+<td align="right">52.42</td>
+<td align="right">55.47</td>
+<td align="right">45</td>
+<td align="right">7.2603</td>
+</tr>
+<tr>
+<td>嘉定区</td>
+<td align="right">4,916</td>
+<td align="right">7.68</td>
+<td align="right">506,515</td>
+<td align="right">103.03</td>
+<td align="right">4</td>
+<td align="right">57.10</td>
+<td align="right">55.22</td>
+<td align="right">40</td>
+<td align="right">7.2385</td>
+</tr>
+<tr>
+<td>徐汇区</td>
+<td align="right">4,491</td>
+<td align="right">7.01</td>
+<td align="right">2,203,609</td>
+<td align="right">490.67</td>
+<td align="right">30</td>
+<td align="right">38.54</td>
+<td align="right">80.14</td>
+<td align="right">44</td>
+<td align="right">7.4087</td>
+</tr>
+<tr>
+<td>杨浦区</td>
+<td align="right">4,068</td>
+<td align="right">6.35</td>
+<td align="right">1,362,993</td>
+<td align="right">335.05</td>
+<td align="right">17</td>
+<td align="right">43.81</td>
+<td align="right">57.85</td>
+<td align="right">41</td>
+<td align="right">7.3588</td>
+</tr>
+<tr>
+<td>普陀区</td>
+<td align="right">3,799</td>
+<td align="right">5.93</td>
+<td align="right">1,124,280</td>
+<td align="right">295.94</td>
+<td align="right">11</td>
+<td align="right">48.09</td>
+<td align="right">59.31</td>
+<td align="right">39</td>
+<td align="right">7.2841</td>
+</tr>
+<tr>
+<td>长宁区</td>
+<td align="right">3,698</td>
+<td align="right">5.78</td>
+<td align="right">1,605,367</td>
+<td align="right">434.12</td>
+<td align="right">35</td>
+<td align="right">37.37</td>
+<td align="right">96.60</td>
+<td align="right">50</td>
+<td align="right">7.4293</td>
+</tr>
+<tr>
+<td>青浦区</td>
+<td align="right">3,144</td>
+<td align="right">4.91</td>
+<td align="right">130,208</td>
+<td align="right">41.41</td>
+<td align="right">3</td>
+<td align="right">59.29</td>
+<td align="right">54.77</td>
+<td align="right">43</td>
+<td align="right">7.1872</td>
+</tr>
+<tr>
+<td>闸北区*</td>
+<td align="right">3,122</td>
+<td align="right">4.88</td>
+<td align="right">910,696</td>
+<td align="right">291.70</td>
+<td align="right">12</td>
+<td align="right">47.41</td>
+<td align="right">57.36</td>
+<td align="right">36</td>
+<td align="right">7.3092</td>
+</tr>
+<tr>
+<td>黄浦区</td>
+<td align="right">2,946</td>
+<td align="right">4.60</td>
+<td align="right">2,032,861</td>
+<td align="right">690.04</td>
+<td align="right">32.5</td>
+<td align="right">37.64</td>
+<td align="right">98.37</td>
+<td align="right">38</td>
+<td align="right">7.3525</td>
+</tr>
+<tr>
+<td>虹口区</td>
+<td align="right">2,878</td>
+<td align="right">4.49</td>
+<td align="right">900,406</td>
+<td align="right">312.86</td>
+<td align="right">15</td>
+<td align="right">44.02</td>
+<td align="right">62.30</td>
+<td align="right">36</td>
+<td align="right">7.2870</td>
+</tr>
+<tr>
+<td>静安区</td>
+<td align="right">2,477</td>
+<td align="right">3.87</td>
+<td align="right">1,505,694</td>
+<td align="right">607.87</td>
+<td align="right">48</td>
+<td align="right">35.81</td>
+<td align="right">91.13</td>
+<td align="right">50</td>
+<td align="right">7.5131</td>
+</tr>
+<tr>
+<td>卢湾区*</td>
+<td align="right">2,121</td>
+<td align="right">3.31</td>
+<td align="right">1,451,979</td>
+<td align="right">684.57</td>
+<td align="right">54</td>
+<td align="right">35.60</td>
+<td align="right">95.60</td>
+<td align="right">50.5</td>
+<td align="right">7.4905</td>
+</tr>
+<tr>
+<td>奉贤区</td>
+<td align="right">11</td>
+<td align="right">0.02</td>
+<td align="right">34</td>
+<td align="right">3.09</td>
+<td align="right">1</td>
+<td align="right">100</td>
+<td align="right">—（无正人均）</td>
+<td align="right">—</td>
+<td align="right">7.1576</td>
+</tr>
+<tr>
+<td>金山区</td>
+<td align="right">10</td>
+<td align="right">0.02</td>
+<td align="right">589</td>
+<td align="right">58.90</td>
+<td align="right">1.5</td>
+<td align="right">80</td>
+<td align="right">102.50</td>
+<td align="right">102.5</td>
+<td align="right">7.0533</td>
+</tr>
+</tbody></table>
+<h2 id="三、高点评记录-Top-12（按-Excel-行号标注）"><a href="#三、高点评记录-Top-12（按-Excel-行号标注）" class="headerlink" title="三、高点评记录 Top 12（按 Excel 行号标注）"></a>三、高点评记录 Top 12（按 Excel 行号标注）</h2><table>
+<thead>
+<tr>
+<th align="right">Excel 行号</th>
+<th>类别</th>
+<th>行政区</th>
+<th align="right">点评数</th>
+<th align="right">口味</th>
+<th align="right">环境</th>
+<th align="right">服务</th>
+<th align="right">三项均分</th>
+<th align="right">人均(元)</th>
+<th align="right">经度 Lng</th>
+<th align="right">纬度 Lat</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">19257</td>
+<td>川菜</td>
+<td>黄浦区</td>
+<td align="right">38,643</td>
+<td align="right">7.4</td>
+<td align="right">6.6</td>
+<td align="right">6.4</td>
+<td align="right">6.8000</td>
+<td align="right">67</td>
+<td align="right">121.47558</td>
+<td align="right">31.22904</td>
+</tr>
+<tr>
+<td align="right">10587</td>
+<td>火锅</td>
+<td>浦东新区</td>
+<td align="right">35,708</td>
+<td align="right">8.3</td>
+<td align="right">8.0</td>
+<td align="right">8.2</td>
+<td align="right">8.1667</td>
+<td align="right">118</td>
+<td align="right">121.51182</td>
+<td align="right">31.23175</td>
+</tr>
+<tr>
+<td align="right">19070</td>
+<td>快餐</td>
+<td>黄浦区</td>
+<td align="right">33,183</td>
+<td align="right">7.9</td>
+<td align="right">7.4</td>
+<td align="right">7.5</td>
+<td align="right">7.6000</td>
+<td align="right">49</td>
+<td align="right">121.47617</td>
+<td align="right">31.22879</td>
+</tr>
+<tr>
+<td align="right">19894</td>
+<td>火锅</td>
+<td>虹口区</td>
+<td align="right">33,146</td>
+<td align="right">8.7</td>
+<td align="right">8.6</td>
+<td align="right">8.6</td>
+<td align="right">8.6333</td>
+<td align="right">123</td>
+<td align="right">121.47387</td>
+<td align="right">31.27244</td>
+</tr>
+<tr>
+<td align="right">38292</td>
+<td>浙菜</td>
+<td>长宁区</td>
+<td align="right">32,881</td>
+<td align="right">8.5</td>
+<td align="right">8.9</td>
+<td align="right">8.3</td>
+<td align="right">8.5667</td>
+<td align="right">82</td>
+<td align="right">121.41200</td>
+<td align="right">31.22097</td>
+</tr>
+<tr>
+<td align="right">11215</td>
+<td>疆菜</td>
+<td>杨浦区</td>
+<td align="right">30,859</td>
+<td align="right">8.8</td>
+<td align="right">8.5</td>
+<td align="right">8.4</td>
+<td align="right">8.5667</td>
+<td align="right">91</td>
+<td align="right">121.50885</td>
+<td align="right">31.30507</td>
+</tr>
+<tr>
+<td align="right">19040</td>
+<td>火锅</td>
+<td>黄浦区</td>
+<td align="right">27,893</td>
+<td align="right">9.0</td>
+<td align="right">8.3</td>
+<td align="right">8.8</td>
+<td align="right">8.7000</td>
+<td align="right">144</td>
+<td align="right">121.47625</td>
+<td align="right">31.22896</td>
+</tr>
+<tr>
+<td align="right">20793</td>
+<td>南菜</td>
+<td>黄浦区</td>
+<td align="right">27,861</td>
+<td align="right">8.4</td>
+<td align="right">8.8</td>
+<td align="right">8.6</td>
+<td align="right">8.6000</td>
+<td align="right">95</td>
+<td align="right">121.47123</td>
+<td align="right">31.23634</td>
+</tr>
+<tr>
+<td align="right">19907</td>
+<td>海鲜</td>
+<td>虹口区</td>
+<td align="right">27,604</td>
+<td align="right">8.6</td>
+<td align="right">8.5</td>
+<td align="right">8.4</td>
+<td align="right">8.5000</td>
+<td align="right">112</td>
+<td align="right">121.47387</td>
+<td align="right">31.27244</td>
+</tr>
+<tr>
+<td align="right">22985</td>
+<td>火锅</td>
+<td>卢湾区*</td>
+<td align="right">27,043</td>
+<td align="right">9.1</td>
+<td align="right">8.7</td>
+<td align="right">8.9</td>
+<td align="right">8.9000</td>
+<td align="right">135</td>
+<td align="right">121.46322</td>
+<td align="right">31.20856</td>
+</tr>
+<tr>
+<td align="right">29808</td>
+<td>火锅</td>
+<td>徐汇区</td>
+<td align="right">26,820</td>
+<td align="right">7.7</td>
+<td align="right">6.9</td>
+<td align="right">7.2</td>
+<td align="right">7.2667</td>
+<td align="right">88</td>
+<td align="right">121.44082</td>
+<td align="right">31.19894</td>
+</tr>
+<tr>
+<td align="right">8616</td>
+<td>疆菜</td>
+<td>浦东新区</td>
+<td align="right">26,159</td>
+<td align="right">9.0</td>
+<td align="right">8.7</td>
+<td align="right">8.6</td>
+<td align="right">8.7667</td>
+<td align="right">93</td>
+<td align="right">121.52322</td>
+<td align="right">31.22496</td>
+</tr>
+</tbody></table>
+<p>亮点一眼可见：<strong>点评最多的第 19257 行三项均分只有 6.80（环境 6.6、服务 6.4 拖后腿）</strong>；而第 22985 行（卢湾区*标签火锅，人均 135 元）三项均分达到 <strong>8.90</strong>，点评也有 27,043 条。在“点评 ≥100 条”的记录里，三项均分最高的一档集中在 <strong>9.27～9.40 分</strong>（最高为第 47820 行，长宁区“美食”标签，195 条点评，口味 9.3 &#x2F; 环境 9.4 &#x2F; 服务 9.5，人均 261 元，三项均分 9.40）。</p>
+<h2 id="四、极端价格记录：为什么不能直接抄进“最贵餐厅榜”"><a href="#四、极端价格记录：为什么不能直接抄进“最贵餐厅榜”" class="headerlink" title="四、极端价格记录：为什么不能直接抄进“最贵餐厅榜”"></a>四、极端价格记录：为什么不能直接抄进“最贵餐厅榜”</h2><table>
+<thead>
+<tr>
+<th align="right">Excel 行号</th>
+<th>类别</th>
+<th>行政区</th>
+<th align="right">点评数</th>
+<th align="right">三项均分</th>
+<th align="right">人均消费(元)</th>
+<th>需要警惕的地方</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">41542</td>
+<td>湾菜</td>
+<td>长宁区</td>
+<td align="right">49</td>
+<td align="right">7.60</td>
+<td align="right">6,309</td>
+<td>全场最高价，但仅 49 条点评、三项分全为 7.6，像团购套餐&#x2F;单位标价异常</td>
+</tr>
+<tr>
+<td align="right">16145</td>
+<td>西餐</td>
+<td>黄浦区</td>
+<td align="right">544</td>
+<td align="right">9.2667</td>
+<td align="right">5,657</td>
+<td>高价且高点评，可能是高端定制&#x2F;多人套餐，不能直接当普通单人餐标</td>
+</tr>
+<tr>
+<td align="right">13514</td>
+<td>甜点</td>
+<td>虹口区</td>
+<td align="right">48</td>
+<td align="right">7.40</td>
+<td align="right">2,912</td>
+<td>甜点标签出现近 3,000 元人均，极可能是整个蛋糕&#x2F;宴席套餐价被当成人均</td>
+</tr>
+<tr>
+<td align="right">16367</td>
+<td>本菜*</td>
+<td>黄浦区</td>
+<td align="right">712</td>
+<td align="right">8.2333</td>
+<td align="right">2,827</td>
+<td>偏宴席&#x2F;商务场景的客单口径</td>
+</tr>
+<tr>
+<td align="right">15936</td>
+<td>美食*</td>
+<td>黄浦区</td>
+<td align="right">91</td>
+<td align="right">9.0667</td>
+<td align="right">2,601</td>
+<td>品类标签笼统，点评样本不大</td>
+</tr>
+</tbody></table>
+<p>全表人均 &gt;500 元的有 <strong>305 条（0.48%）</strong>，&gt;1,000 元的有 <strong>64 条</strong>。它们拉高均值的效果非常明显，但对普通消费者“今天一个人吃什么”没有预算指导意义。这也是主分析文里反复建议用<strong>中位数 45 元</strong>的原因。</p>
+<h2 id="五、如果再做一轮深度清洗，我建议怎么做？"><a href="#五、如果再做一轮深度清洗，我建议怎么做？" class="headerlink" title="五、如果再做一轮深度清洗，我建议怎么做？"></a>五、如果再做一轮深度清洗，我建议怎么做？</h2><p>这份表叫“清洗后”，说明已经做过基础清洗（无缺失、无完全重复、类型统一），但距离严谨的商业分析还差四步：</p>
+<ol>
+<li><strong>给人均 0 值单独建标记列，而不是简单填均值或全部删掉。</strong> 其中 11,622 条同时是 0 点评+0 人均，可以归为“信息不足的冷清店”；另外 17,544 条点评数 &gt;0 但人均为 0，更可能是平台未抓取到人均字段，价格分析剔除、热度分析保留。</li>
+<li><strong>回源补店名、地址与采集时间。</strong> 没有店名就无法识别连锁门店与单店重复，也无法核实 6,309 元这类极端值到底是“单人价”还是“套餐总价”。</li>
+<li><strong>建立区划与品类映射字典，但保留原列。</strong> 建议新增 <code>行政区_现行</code> 列（将卢湾区映射到黄浦区、闸北区映射到静安区），新增 <code>品类_规范</code> 列，并通过回查原平台&#x2F;文本把截断标签核实后再补全；对 6,290 条笼统的“美食”标签尽量二次细分。</li>
+<li><strong>坐标系确认与空间去重。</strong> 先确认 <code>Lng/Lat</code> 是 WGS84、GCJ-02 还是 BD-09，再做基于门店名称 + 距离阈值（如 50 米内）的去重，而不是只按坐标相等删行。地图制图需使用合规审图号底图并处理坐标偏移。</li>
+</ol>
+<hr>
+<ul>
+<li>返回主分析长文：<a href="/shanghai-catering-blog/2026/12/25/shanghai-catering-insights/">6.4万条餐饮数据里的上海食光</a></li>
+<li>原始数据下载：<a href="/shanghai-catering-blog/downloads/shanghai-catering-cleaned.xlsx">shanghai-catering-cleaned.xlsx</a></li>
+<li>个人电影与生活博客：<a href="https://95fzjgf4mh-byte.github.io/">黄籽皓的博客</a></li>
+</ul>
+
+                
+            </div>
+            <hr/>
+
+            
+
+    <div class="reprint" id="reprint-statement">
+        
+            <div class="reprint__author">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-user">
+                        文章作者:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="/shanghai-catering-blog/about" rel="external nofollow noreferrer">黄籽皓</a>
+                </span>
+            </div>
+            <div class="reprint__type">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-link">
+                        文章链接:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="https://95fzjgf4mh-byte.github.io/shanghai-catering-blog/shanghai-catering-blog/2026/12/25/shanghai-catering-rankings-appendix/">https://95fzjgf4mh-byte.github.io/shanghai-catering-blog/shanghai-catering-blog/2026/12/25/shanghai-catering-rankings-appendix/</a>
+                </span>
+            </div>
+            <div class="reprint__notice">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-copyright">
+                        版权声明:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    本博客所有文章除特別声明外，均采用
+                    <a href="https://creativecommons.org/licenses/by/4.0/deed.zh" rel="external nofollow noreferrer" target="_blank">CC BY 4.0</a>
+                    许可协议。转载请注明来源
+                    <a href="/shanghai-catering-blog/about" target="_blank">黄籽皓</a>
+                    !
+                </span>
+            </div>
+        
+    </div>
+
+    <script async defer>
+      document.addEventListener("copy", function (e) {
+        let toastHTML = '<span>复制成功，请遵循本文的转载规则</span><button class="btn-flat toast-action" onclick="navToReprintStatement()" style="font-size: smaller">查看</a>';
+        M.toast({html: toastHTML})
+      });
+
+      function navToReprintStatement() {
+        $("html, body").animate({scrollTop: $("#reprint-statement").offset().top - 80}, 800);
+      }
+    </script>
+
+
+
+            <div class="tag_share" style="display: block;">
+                <div class="post-meta__tag-list" style="display: inline-block;">
+                    
+                        <div class="article-tag">
+                            
+                                <a href="/shanghai-catering-blog/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                                    <span class="chip bg-color">上海餐饮</span>
+                                </a>
+                            
+                                <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E9%99%84%E5%BD%95/">
+                                    <span class="chip bg-color">数据附录</span>
+                                </a>
+                            
+                                <a href="/shanghai-catering-blog/tags/%E6%8E%92%E8%A1%8C%E6%A6%9C/">
+                                    <span class="chip bg-color">排行榜</span>
+                                </a>
+                            
+                                <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                                    <span class="chip bg-color">数据清洗</span>
+                                </a>
+                            
+                        </div>
+                    
+                </div>
+                <div class="post_share" style="zoom: 80%; width: fit-content; display: inline-block; float: right; margin: -0.15rem 0;">
+                    <link rel="stylesheet" type="text/css" href="/shanghai-catering-blog/libs/share/css/share.min.css">
+<div id="article-share">
+
+    
+
+    
+
+</div>
+
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+<article id="prenext-posts" class="prev-next articles">
+    <div class="row article-row">
+        
+        <div class="article col s12 m6" data-aos="fade-up" data-aos="fade-up">
+            <div class="article-badge left-badge text-color">
+                <i class="far fa-dot-circle"></i>&nbsp;本篇
+            </div>
+            <div class="card">
+                <a href="/shanghai-catering-blog/2026/12/25/shanghai-catering-rankings-appendix/">
+                    <div class="card-image">
+                        
+                        <img src="/shanghai-catering-blog/medias/featureimages/21.jpg" class="responsive-img" alt="上海餐饮数据榜单与字段口径附录：28个品类、17个区标签全表与二次清洗建议">
+                        
+                        <span class="card-title">上海餐饮数据榜单与字段口径附录：28个品类、17个区标签全表与二次清洗建议</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-12-25
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/shanghai-catering-blog/categories/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE%E6%95%B0%E6%8D%AE/" class="post-category">
+                                    上海餐饮数据
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/shanghai-catering-blog/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                        <span class="chip bg-color">上海餐饮</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E9%99%84%E5%BD%95/">
+                        <span class="chip bg-color">数据附录</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E6%8E%92%E8%A1%8C%E6%A6%9C/">
+                        <span class="chip bg-color">排行榜</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E6%B8%85%E6%B4%97/">
+                        <span class="chip bg-color">数据清洗</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge right-badge text-color">
+                下一篇&nbsp;<i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="card">
+                <a href="/shanghai-catering-blog/2026/12/25/shanghai-catering-insights/">
+                    <div class="card-image">
+                        
+                        <img src="/shanghai-catering-blog/medias/featureimages/15.jpg" class="responsive-img" alt="6.4万条餐饮数据里的上海食光：火锅人气登顶，前10%记录拿走81%点评">
+                        
+                        <span class="card-title">6.4万条餐饮数据里的上海食光：火锅人气登顶，前10%记录拿走81%点评</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2026-12-25
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-bookmark fa-fw icon-category"></i>
+                            
+                            <a href="/shanghai-catering-blog/categories/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE%E6%95%B0%E6%8D%AE/" class="post-category">
+                                    上海餐饮数据
+                                </a>
+                            
+                            
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/shanghai-catering-blog/tags/%E4%B8%8A%E6%B5%B7%E9%A4%90%E9%A5%AE/">
+                        <span class="chip bg-color">上海餐饮</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/">
+                        <span class="chip bg-color">数据分析</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E6%B6%88%E8%B4%B9%E8%A7%82%E5%AF%9F/">
+                        <span class="chip bg-color">消费观察</span>
+                    </a>
+                    
+                    <a href="/shanghai-catering-blog/tags/%E5%93%81%E7%B1%BB%E6%A0%BC%E5%B1%80/">
+                        <span class="chip bg-color">品类格局</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</article>
+
+</div>
+
+
+
+<!-- 代码块功能依赖 -->
+<script type="text/javascript" src="/shanghai-catering-blog/libs/codeBlock/codeBlockFuction.js"></script>
+
+
+
+<!-- 代码语言 -->
+
+<script type="text/javascript" src="/shanghai-catering-blog/libs/codeBlock/codeLang.js"></script>
+
+
+<!-- 代码块复制 -->
+
+<script type="text/javascript" src="/shanghai-catering-blog/libs/codeBlock/codeCopy.js"></script>
+
+
+<!-- 代码块收缩 -->
+
+<script type="text/javascript" src="/shanghai-catering-blog/libs/codeBlock/codeShrink.js"></script>
+
+
+
+    </div>
+    <div id="toc-aside" class="expanded col l3 hide-on-med-and-down">
+        <div class="toc-widget card" style="background-color: white;">
+            <div class="toc-title"><i class="far fa-list-alt"></i>&nbsp;&nbsp;目录</div>
+            <div id="toc-content"></div>
+        </div>
+    </div>
+</div>
+
+<!-- TOC 悬浮按钮. -->
+
+<div id="floating-toc-btn" class="hide-on-med-and-down">
+    <a class="btn-floating btn-large bg-color">
+        <i class="fas fa-list-ul"></i>
+    </a>
+</div>
+
+
+<script src="/shanghai-catering-blog/libs/tocbot/tocbot.min.js"></script>
+<script>
+    $(function () {
+        tocbot.init({
+            tocSelector: '#toc-content',
+            contentSelector: '#articleContent',
+            headingsOffset: -($(window).height() * 0.4 - 45),
+            collapseDepth: Number('0'),
+            headingSelector: 'h2, h3, h4'
+        });
+
+        // Set scroll toc fixed.
+        let tocHeight = parseInt($(window).height() * 0.4 - 64);
+        let $tocWidget = $('.toc-widget');
+        $(window).scroll(function () {
+            let scroll = $(window).scrollTop();
+            /* add post toc fixed. */
+            if (scroll > tocHeight) {
+                $tocWidget.addClass('toc-fixed');
+            } else {
+                $tocWidget.removeClass('toc-fixed');
+            }
+        });
+
+        
+        /* 修复文章卡片 div 的宽度. */
+        let fixPostCardWidth = function (srcId, targetId) {
+            let srcDiv = $('#' + srcId);
+            if (srcDiv.length === 0) {
+                return;
+            }
+
+            let w = srcDiv.width();
+            if (w >= 450) {
+                w = w + 21;
+            } else if (w >= 350 && w < 450) {
+                w = w + 18;
+            } else if (w >= 300 && w < 350) {
+                w = w + 16;
+            } else {
+                w = w + 14;
+            }
+            $('#' + targetId).width(w);
+        };
+
+        // 切换TOC目录展开收缩的相关操作.
+        const expandedClass = 'expanded';
+        let $tocAside = $('#toc-aside');
+        let $mainContent = $('#main-content');
+        $('#floating-toc-btn .btn-floating').click(function () {
+            if ($tocAside.hasClass(expandedClass)) {
+                $tocAside.removeClass(expandedClass).hide();
+                $mainContent.removeClass('l9');
+            } else {
+                $tocAside.addClass(expandedClass).show();
+                $mainContent.addClass('l9');
+            }
+            fixPostCardWidth('artDetail', 'prenext-posts');
+        });
+        
+    });
+</script>
+
+    
+
+</main>
+
+
+
+
+    <footer class="page-footer bg-color">
+    
+
+    <div class="container row center-align"
+         style="margin-bottom: 0px !important;">
+        <div class="col s12 m8 l8 copy-right">
+            Copyright&nbsp;&copy;
+            
+                <span id="year">2019-2026</span>
+            
+            <a href="/shanghai-catering-blog/about" target="_blank">黄籽皓</a>
+            |&nbsp;Powered by&nbsp;<a href="https://hexo.io/" target="_blank">Hexo</a>
+            |&nbsp;Theme&nbsp;<a href="https://github.com/blinkfox/hexo-theme-matery" target="_blank">Matery</a>
+            
+            <br>
+            
+            
+            
+            
+            
+            <br>
+
+            <!-- 运行天数提醒. -->
+            
+            <br>
+            
+        </div>
+        <div class="col s12 m4 l4 social-link ">
+    <a href="https://github.com/95fzjgf4mh-byte/shanghai-catering-blog" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github"></i>
+    </a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <a href="/shanghai-catering-blog/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss"></i>
+    </a>
+
+</div>
+    </div>
+</footer>
+
+<div class="progress-bar"></div>
+
+
+    <!-- 搜索遮罩框 -->
+<div id="searchModal" class="modal">
+    <div class="modal-content">
+        <div class="search-header">
+            <span class="title"><i class="fas fa-search"></i>&nbsp;&nbsp;搜索</span>
+            <input type="search" id="searchInput" name="s" placeholder="请输入搜索的关键字"
+                   class="search-input">
+        </div>
+        <div id="searchResult"></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+$(function () {
+    var searchFunc = function (path, search_id, content_id) {
+        'use strict';
+        $.ajax({
+            url: path,
+            dataType: "xml",
+            success: function (xmlResponse) {
+                // get the contents from search data
+                var datas = $("entry", xmlResponse).map(function () {
+                    return {
+                        title: $("title", this).text(),
+                        content: $("content", this).text(),
+                        url: $("url", this).text()
+                    };
+                }).get();
+                var $input = document.getElementById(search_id);
+                var $resultContent = document.getElementById(content_id);
+                $input.addEventListener('input', function () {
+                    var str = '<ul class=\"search-result-list\">';
+                    var keywords = this.value.trim().toLowerCase().split(/[\s\-]+/);
+                    $resultContent.innerHTML = "";
+                    if (this.value.trim().length <= 0) {
+                        return;
+                    }
+                    // perform local searching
+                    datas.forEach(function (data) {
+                        var isMatch = true;
+                        var data_title = data.title.trim().toLowerCase();
+                        var data_content = data.content.trim().replace(/<[^>]+>/g, "").toLowerCase();
+                        var data_url = data.url;
+                        data_url = data_url.indexOf('/') === 0 ? data.url : '/' + data_url;
+                        var index_title = -1;
+                        var index_content = -1;
+                        var first_occur = -1;
+                        // only match artiles with not empty titles and contents
+                        if (data_title !== '' && data_content !== '') {
+                            keywords.forEach(function (keyword, i) {
+                                index_title = data_title.indexOf(keyword);
+                                index_content = data_content.indexOf(keyword);
+                                if (index_title < 0 && index_content < 0) {
+                                    isMatch = false;
+                                } else {
+                                    if (index_content < 0) {
+                                        index_content = 0;
+                                    }
+                                    if (i === 0) {
+                                        first_occur = index_content;
+                                    }
+                                }
+                            });
+                        }
+                        // show search results
+                        if (isMatch) {
+                            str += "<li><a href='" + data_url + "' class='search-result-title'>" + data_title + "</a>";
+                            var content = data.content.trim().replace(/<[^>]+>/g, "");
+                            if (first_occur >= 0) {
+                                // cut out 100 characters
+                                var start = first_occur - 20;
+                                var end = first_occur + 80;
+                                if (start < 0) {
+                                    start = 0;
+                                }
+                                if (start === 0) {
+                                    end = 100;
+                                }
+                                if (end > content.length) {
+                                    end = content.length;
+                                }
+                                var match_content = content.substr(start, end);
+                                // highlight all keywords
+                                keywords.forEach(function (keyword) {
+                                    var regS = new RegExp(keyword, "gi");
+                                    match_content = match_content.replace(regS, "<em class=\"search-keyword\">" + keyword + "</em>");
+                                });
+
+                                str += "<p class=\"search-result\">" + match_content + "...</p>"
+                            }
+                            str += "</li>";
+                        }
+                    });
+                    str += "</ul>";
+                    $resultContent.innerHTML = str;
+                });
+            }
+        });
+    };
+
+    searchFunc('/shanghai-catering-blog/search.xml', 'searchInput', 'searchResult');
+});
+</script>
+
+    <!-- 白天和黑夜主题 -->
+<div class="stars-con">
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>  
+</div>
+
+<script>
+    function switchNightMode() {
+        $('<div class="Cuteen_DarkSky"><div class="Cuteen_DarkPlanet"></div></div>').appendTo($('body')),
+        setTimeout(function () {
+            $('body').hasClass('DarkMode') 
+            ? ($('body').removeClass('DarkMode'), localStorage.setItem('isDark', '0'), $('#sum-moon-icon').removeClass("fa-sun").addClass('fa-moon')) 
+            : ($('body').addClass('DarkMode'), localStorage.setItem('isDark', '1'), $('#sum-moon-icon').addClass("fa-sun").removeClass('fa-moon')),
+            
+            setTimeout(function () {
+            $('.Cuteen_DarkSky').fadeOut(1e3, function () {
+                $(this).remove()
+            })
+            }, 2e3)
+        })
+    }
+</script>
+
+    <!-- 回到顶部按钮 -->
+<div id="backTop" class="top-scroll">
+    <a class="btn-floating btn-large waves-effect waves-light" href="#!">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</div>
+
+
+    <script src="/shanghai-catering-blog/libs/materialize/materialize.min.js"></script>
+    <script src="/shanghai-catering-blog/libs/masonry/masonry.pkgd.min.js"></script>
+    <script src="/shanghai-catering-blog/libs/aos/aos.js"></script>
+    <script src="/shanghai-catering-blog/libs/scrollprogress/scrollProgress.min.js"></script>
+    <script src="/shanghai-catering-blog/libs/lightGallery/js/lightgallery-all.min.js"></script>
+    <script src="/shanghai-catering-blog/js/matery.js"></script>
+
+    
+
+    
+    
+    
+
+    <!-- 雪花特效 -->
+    
+
+    <!-- 鼠标星星特效 -->
+    
+
+    
+
+    <!-- Baidu Analytics -->
+
+    <!-- Baidu Push -->
+
+<script>
+    (function () {
+        var bp = document.createElement('script');
+        var curProtocol = window.location.protocol.split(':')[0];
+        if (curProtocol === 'https') {
+            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+        } else {
+            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+        }
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(bp, s);
+    })();
+</script>
+
+    
+    <script src="/shanghai-catering-blog/libs/others/clicklove.js" async="async"></script>
+    
+    
+
+    
+
+    
+
+    <!--腾讯兔小巢-->
+    
+    
+
+    
+
+    
+
+    
+    <script src="/shanghai-catering-blog/libs/instantpage/instantpage.js" type="module"></script>
+    
+
+</body>
+
+</html>
